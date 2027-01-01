@@ -1,0 +1,31 @@
+.site-header .wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: none;
+  padding: 0;
+}
+
+.site-header .site-title,
+.site-header .site-nav {
+  float: none;
+}
+
+.site-header .site-nav {
+  margin-left: auto;
+}
+
+.site-header .trigger {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.site-header .page-link {
+  color: var(--link-visited);
+  margin-left: 0;
+}
+
+.site-header .site-title {
+  color: var(--link-visited);
+}

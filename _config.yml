@@ -18,15 +18,14 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 
-title: Kevin Lim's personal website
+title: Kevin Lim
 email: kevinlim@andrew.cmu.edu
-description: Hello what up
+description: A personal website for Kevin Lim, a student at Carnegie Mellon University studying Computational Finance.
 author: Kevin Lim
-
 
 baseurl: "" 
 url: "https://github.io" # the base hostname & protocol for your site, e.g. http://example.com
-twitter_username: 
+instagram_username: kevkev1326
 github_username: KelvinCMU
 
 # Build settings
