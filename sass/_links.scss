@@ -1,0 +1,22 @@
+a:hover,
+a:focus-visible,
+.site-header .site-title:hover,
+.site-header .page-link:hover {
+  color: #2f3a4b;
+  text-decoration: none;
+}
+
+a:focus {
+  outline: none;
+}
+
+a:focus-visible {
+  color: #2f3a4b;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.site-header .site-title:focus-visible,
+.site-header .page-link:focus-visible {
+  color: #2f3a4b;
+}

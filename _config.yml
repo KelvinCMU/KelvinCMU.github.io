@@ -28,11 +28,16 @@ baseurl: ""
 url: "https://github.io" # the base hostname & protocol for your site, e.g. http://example.com
 instagram_username: kevkev1326
 github_username: KelvinCMU
+header_pages:
+  - about.markdown
 
 # Build settings
 theme: minima
 plugins:
   - jekyll-feed
+
+sass:
+  sass_dir: sass
 
 # Exclude from processing.
 # The following items will not be processed, by default.

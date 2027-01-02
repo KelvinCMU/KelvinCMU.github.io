@@ -1,83 +1,6 @@
-.site-header {
-  position: relative;
-  display: flex;
-  flex: 0 0 64px;
-  align-items: center;
-  width: 100%;
-  height: 64px;
-  border-top: 0;
-  border-bottom: 0;
-  background-color: #fff;
-}
-
-.site-header::after {
-  position: absolute;
-  right: 0;
-  bottom: 0;
-  left: 0;
-  height: 1px;
-  background-color: #e8e8e8;
-  content: "";
-  pointer-events: none;
-}
-
-.site-header .wrapper {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  width: 100%;
-  height: 100%;
-  min-height: 0;
-  max-width: none;
-  padding: 0 1.25rem;
-}
-
-body {
-  display: flex;
-  flex-direction: column;
-  font-family: "Computer Modern Serif", serif;
-  width: 100%;
-  max-width: none;
-  min-height: 100vh;
-  margin: 0;
-  padding: 0;
-}
-
-* {
-  font-weight: 400 !important;
-}
-
-.site-header .site-title,
-.site-header .page-link {
-  line-height: 1;
-  text-transform: lowercase;
-}
-
-.site-header .site-title,
-.site-header .site-nav {
-  float: none;
-}
-
-.site-header .site-nav {
-  margin-left: auto;
-}
-
-.site-header .trigger {
-  display: flex;
-  gap: 1.5rem;
-}
-
-.site-header .page-link {
-  color: var(--link-visited);
-  margin-left: 0;
-}
-
-.site-header .site-title {
-  color: var(--link-visited);
-}
-
 .site-footer {
   position: relative;
+  z-index: 11;
   display: flex;
   flex: 0 0 64px;
   align-items: center;
@@ -86,6 +9,7 @@ body {
   padding: 0;
   border-top: 0;
   background-color: #fff;
+  box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.12);
 }
 
 .site-footer::before {
@@ -95,6 +19,17 @@ body {
   left: 0;
   height: 1px;
   background-color: #e8e8e8;
+  content: "";
+  pointer-events: none;
+}
+
+.site-footer::after {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: var(--footer-overscroll-fill, 0px);
+  background-color: #fff;
   content: "";
   pointer-events: none;
 }
@@ -118,6 +53,7 @@ body {
   margin: 0;
   padding: 0;
   list-style: none;
+  font-size: 0.95rem;
 }
 
 .footer-contact-list a {
@@ -154,26 +90,13 @@ body {
   stroke: none;
 }
 
-a:hover,
-a:focus-visible,
-.site-header .site-title:hover,
-.site-header .page-link:hover {
-  color: #2f3a4b;
-  text-decoration: none;
-}
-
-main.page-content {
-  flex: 1 0 auto;
-  width: 100%;
-}
-
 @media (max-width: 600px) {
   .footer-contact-list {
     gap: 0.25rem 1rem;
   }
 
   .footer-contact-list a {
-    font-size: 0.75rem;
+    font-size: 0.7rem;
     line-height: 1.2;
   }
 
